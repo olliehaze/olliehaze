@@ -70,7 +70,7 @@ Rust · Python · GDScript · C · JavaScript
 
 **Tools & Environment**
 
-Arch Linux · Git · Neovim · Cargo · Godot
+Linux (desktop & server) · Git · Neovim · Cargo · Godot
 
 ## Currently
 
