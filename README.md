@@ -6,7 +6,7 @@
 
 Building software, tools and game technology.
 
-[GitHub](https://github.com/olliehaze) · [Purify Games](https://purify-games.itch.io/)
+[Website](https://olliehaze.github.io) · [GitHub](https://github.com/olliehaze) · [Purify Games](https://purify-games.itch.io/)
 
 </div>
 
